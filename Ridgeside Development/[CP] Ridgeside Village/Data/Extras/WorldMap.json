@@ -42,6 +42,9 @@
                             "Tooltips": [
                                 {
                                     "Id": "Electrician",
+                                    "LeftNeighbor": "Custom_Ridgeside_RidgesideVillage/Clinic",
+                                    "UpNeighbor": "Custom_Ridgeside_RSVCliff/CableCar",
+                                    "DownNeighbor": "Custom_Ridgeside_RSVTheHike/AbandonedHouse",
                                     "Text": "{{i18n:RSV.Map.Text.Electrician}}",
                                     "PixelArea": {
                                         "X": 169,
@@ -51,6 +54,8 @@
                                     },
                                 },                                {
                                     "Id": "CableCar",
+                                    "LeftNeighbor": "Custom_Ridgeside_RidgesideVillage/Clinic",
+                                    "DownNeighbor": "Custom_Ridgeside_RSVCliff/Electrician",
                                     "Text": "{{i18n:RSV.Map.Text.CableCar}}",
                                     "PixelArea": {
                                         "X": 164,
@@ -315,6 +320,10 @@
                             "Tooltips": [
                                 {
                                     "Id": "BloomingHillFarm",
+                                    "LeftNeighbor": "Custom_Ridgeside_RidgesideVillage/LolaShed",
+                                    "RightNeighbor": "Custom_Ridgeside_RidgesideVillage/Heaps",
+                                    "UpNeighbor": "Custom_Ridgeside_RidgeFalls/RidgeFalls",
+                                    "DownNeighbor": "Custom_Ridgeside_RidgesideVillage/BloomingHillFarmChickenCoop",
                                     "Text": "{{i18n:RSV.Map.Text.BloomingHillFarm}}",
                                     "PixelArea": {
                                         "X": 14,
@@ -325,6 +334,10 @@
                                 },
                                 {
                                     "Id": "BloomingHillFarmChickenCoop",
+                                    "LeftNeighbor": "Custom_Ridgeside_RidgesideVillage/LolaShed",
+                                    "RightNeighbor": "Custom_Ridgeside_RidgesideVillage/Starbound",
+                                    "UpNeighbor": "Custom_Ridgeside_RidgesideVillage/BloomingHillFarm",
+                                    "DownNeighbor": "Custom_Ridgeside_RidgesideVillage/Bladebane",
                                     "Text": "{{i18n:RSV.Map.Text.JericChickens}}",
                                     "PixelArea": {
                                         "X": 17,
@@ -335,6 +348,10 @@
                                 },
                                 {
                                     "Id": "Heaps",
+                                    "LeftNeighbor": "Custom_Ridgeside_RidgesideVillage/BloomingHillFarm",
+                                    "RightNeighbor": "Custom_Ridgeside_RidgesideVillage/Daniels",
+                                    "UpNeighbor": "Custom_Ridgeside_Ridge/Ridge",
+                                    "DownNeighbor": "Custom_Ridgeside_RidgesideVillage/Starbound",
                                     "Text": "{{i18n:RSV.Map.Text.Heaps}}",
                                     "PixelArea": {
                                         "X": 62,
@@ -345,6 +362,10 @@
                                 },
                                 {
                                     "Id": "Daniels",
+                                    "LeftNeighbor": "Custom_Ridgeside_RidgesideVillage/Heaps",
+                                    "RightNeighbor": "Custom_Ridgeside_RidgesideVillage/Pickens",
+                                    "UpNeighbor": "Custom_Ridgeside_Ridge/Ridge",
+                                    "DownNeighbor": "Custom_Ridgeside_RidgesideVillage/Pickens",
                                     "Text": "{{i18n:RSV.Map.Text.Daniels}}",
                                     "PixelArea": {
                                         "X": 69,
@@ -355,6 +376,10 @@
                                 },
                                 {
                                     "Id": "Pickens",
+                                    "LeftNeighbor": "Custom_Ridgeside_RidgesideVillage/Daniels",
+                                    "RightNeighbor": "Custom_Ridgeside_RidgesideVillage/LogCabinHotel",
+                                    "UpNeighbor": "Custom_Ridgeside_RidgesideVillage/Daniels",
+                                    "DownNeighbor": "Custom_Ridgeside_RidgesideVillage/Pikas",
                                     "Text": "{{i18n:RSV.Map.Text.Pickens}}",
                                     "PixelArea": {
                                         "X": 74,
@@ -365,6 +390,10 @@
                                 },
                                 {
                                     "Id": "LogCabinHotel",
+                                    "LeftNeighbor": "Custom_Ridgeside_RidgesideVillage/Pickens",
+                                    "RightNeighbor": "Custom_Ridgeside_RidgesideVillage/OddJobs",
+                                    "UpNeighbor": "Custom_Ridgeside_Ridge/NinjaHouse",
+                                    "DownNeighbor": "Custom_Ridgeside_RidgesideVillage/VillageOffice",
                                     "Text": "{{i18n:RSV.Map.Text.LogCabinHotel.firstYear}}",
                                     "PixelArea": {
                                         "X": 90,
@@ -375,6 +404,10 @@
                                 },
                                 {
                                     "Id": "OddJobs",
+                                    "LeftNeighbor": "Custom_Ridgeside_RidgesideVillage/LogCabinHotel",
+                                    "RightNeighbor": "Custom_Ridgeside_RSVCliff/CableCar",
+                                    "UpNeighbor": "Custom_Ridgeside_Ridge/NinjaHouse",
+                                    "DownNeighbor": "Custom_Ridgeside_RidgesideVillage/Clinic",
                                     "Text": "{{i18n:RSV.Map.Text.OddJobs}}",
                                     "PixelArea": {
                                         "X": 108,
@@ -385,6 +418,10 @@
                                 },
                                 {
                                     "Id": "Clinic",
+                                    "LeftNeighbor": "Custom_Ridgeside_RidgesideVillage/VillageOffice",
+                                    "RightNeighbor": "Custom_Ridgeside_RSVCliff/CableCar",
+                                    "UpNeighbor": "Custom_Ridgeside_RidgesideVillage/OddJobs",
+                                    "DownNeighbor": "Custom_Ridgeside_RidgesideVillage/Kobayashi",
                                     "Text": "{{i18n:RSV.Map.Text.Clinic}}",
                                     "PixelArea": {
                                         "X": 106,
@@ -395,6 +432,10 @@
                                 },
                                 {
                                     "Id": "Kobayashi",
+                                    "LeftNeighbor": "Custom_Ridgeside_RidgesideVillage/VillageOffice",
+                                    "RightNeighbor": "Custom_Ridgeside_RSVCliff/Electrician",
+                                    "UpNeighbor": "Custom_Ridgeside_RidgesideVillage/Clinic",
+                                    "DownNeighbor": "Custom_Ridgeside_RidgesideVillage/Amethyne",
                                     "Text": "{{i18n:RSV.Map.Text.Kobayashi}}",
                                     "PixelArea": {
                                         "X": 107,
@@ -405,6 +446,10 @@
                                 },
                                 {
                                     "Id": "VillageOffice",
+                                    "LeftNeighbor": "Custom_Ridgeside_RidgesideVillage/Pikas",
+                                    "RightNeighbor": "Custom_Ridgeside_RidgesideVillage/Kobayashi",
+                                    "UpNeighbor": "Custom_Ridgeside_RidgesideVillage/LogCabinHotel",
+                                    "DownNeighbor": "Custom_Ridgeside_RidgesideVillage/Yojeong",
                                     "Text": "{{i18n:RSV.Map.Text.VillageOffice}}",
                                     "PixelArea": {
                                         "X": 89,
@@ -415,6 +460,10 @@
                                 },
                                 {
                                     "Id": "Amethyne",
+                                    "LeftNeighbor": "Custom_Ridgeside_RidgesideVillage/Yojeong",
+                                    "RightNeighbor": "Custom_Ridgeside_RSVTheHike/Hike",
+                                    "UpNeighbor": "Custom_Ridgeside_RidgesideVillage/Kobayashi",
+                                    "DownNeighbor": "Custom_Ridgeside_RidgesideVillage/WaterResearch",
                                     "Text": "{{i18n:RSV.Map.Text.Amethyne}}",
                                     "PixelArea": {
                                         "X": 103,
@@ -425,6 +474,10 @@
                                 },
                                 {
                                     "Id": "Yojeong",
+                                    "LeftNeighbor": "Custom_Ridgeside_RidgesideVillage/Akina",
+                                    "RightNeighbor": "Custom_Ridgeside_RidgesideVillage/Amethyne",
+                                    "UpNeighbor": "Custom_Ridgeside_RidgesideVillage/Pikas",
+                                    "DownNeighbor": "Custom_Ridgeside_RidgesideVillage/CommunityGreenhouse",
                                     "Text": "{{i18n:RSV.Map.Text.Yojeong}}",
                                     "PixelArea": {
                                         "X": 83,
@@ -435,6 +488,10 @@
                                 },
                                 {
                                     "Id": "CommunityGreenhouse",
+                                    "LeftNeighbor": "Custom_Ridgeside_RidgesideVillage/Rivera",
+                                    "RightNeighbor": "Custom_Ridgeside_RidgesideVillage/Amethyne",
+                                    "UpNeighbor": "Custom_Ridgeside_RidgesideVillage/Yojeong",
+                                    "DownNeighbor": "Custom_Ridgeside_RidgesideVillage/WaterResearch",
                                     "Text": "{{i18n:RSV.Map.Text.CommunityGreenhouse}}",
                                     "PixelArea": {
                                         "X": 75,
@@ -445,6 +502,10 @@
                                 },
                                 {
                                     "Id": "Rivera",
+                                    "LeftNeighbor": "Custom_Ridgeside_RidgesideVillage/Bladebane",
+                                    "RightNeighbor": "Custom_Ridgeside_RidgesideVillage/CommunityGreenhouse",
+                                    "UpNeighbor": "Custom_Ridgeside_RidgesideVillage/Akina",
+                                    "DownNeighbor": "Custom_Ridgeside_RidgesideVillage/Lidens",
                                     "Text": "{{i18n:RSV.Map.Text.Rivera}}",
                                     "PixelArea": {
                                         "X": 59,
@@ -455,6 +516,10 @@
                                 },
                                 {
                                     "Id": "Akina",
+                                    "LeftNeighbor": "Custom_Ridgeside_RidgesideVillage/Bladebane",
+                                    "RightNeighbor": "Custom_Ridgeside_RidgesideVillage/Yojeong",
+                                    "UpNeighbor": "Custom_Ridgeside_RidgesideVillage/Starbound",
+                                    "DownNeighbor": "Custom_Ridgeside_RidgesideVillage/Rivera",
                                     "Text": "{{i18n:RSV.Map.Text.Akina}}",
                                     "PixelArea": {
                                         "X": 60,
@@ -465,6 +530,9 @@
                                 },
                                 {
                                     "Id": "WaterResearch",
+                                    "LeftNeighbor": "Custom_Ridgeside_RidgesideVillage/Lidens",
+                                    "RightNeighbor": "Custom_Ridgeside_RSVTheHike/Hike",
+                                    "UpNeighbor": "Custom_Ridgeside_RidgesideVillage/Amethyne",
                                     "Text": "{{i18n:RSV.Map.Text.WaterResearch}}",
                                     "PixelArea": {
                                         "X": 80,
@@ -475,6 +543,9 @@
                                 },
                                 {
                                     "Id": "Lidens",
+                                    "LeftNeighbor": "Custom_Ridgeside_RidgesideVillage/Nightingale",
+                                    "RightNeighbor": "Custom_Ridgeside_RidgesideVillage/WaterResearch",
+                                    "UpNeighbor": "Custom_Ridgeside_RidgesideVillage/Rivera",
                                     "Text": "{{i18n:RSV.Map.Text.Lidens}}",
                                     "PixelArea": {
                                         "X": 57,
@@ -485,6 +556,8 @@
                                 },
                                 {
                                     "Id": "Nightingale",
+                                    "RightNeighbor": "Custom_Ridgeside_RidgesideVillage/Lidens",
+                                    "UpNeighbor": "Custom_Ridgeside_RidgesideVillage/BloomingHillFarmChickenCoop",
                                     "Text": "{{i18n:RSV.Map.Text.Nightingale}}",
                                     "PixelArea": {
                                         "X": 9,
@@ -495,6 +568,9 @@
                                 },
                                 {
                                     "Id": "Bladebane",
+                                    "RightNeighbor": "Custom_Ridgeside_RidgesideVillage/BloomingHillFarmChickenCoop",
+                                    "UpNeighbor": "Custom_Ridgeside_RidgesideVillage/LolaShed",
+                                    "DownNeighbor": "Custom_Ridgeside_RidgesideVillage/Nightingale",
                                     "Text": "{{i18n:RSV.Map.Text.Bladebane}}",
                                     "PixelArea": {
                                         "X": 8,
@@ -505,6 +581,9 @@
                                 },
                                 {
                                     "Id": "LolaShed",
+                                    "RightNeighbor": "Custom_Ridgeside_RidgesideVillage/BloomingHillFarmChickenCoop",
+                                    "UpNeighbor": "Custom_Ridgeside_RidgesideVillage/BloomingHillFarm",
+                                    "DownNeighbor": "Custom_Ridgeside_RidgesideVillage/Bladebane",
                                     "Text": "{{i18n:RSV.Map.Text.LolaShed}}",
                                     "PixelArea": {
                                         "X": 2,
@@ -515,6 +594,10 @@
                                 },
                                 {
                                     "Id": "Pikas",
+                                    "LeftNeighbor": "Custom_Ridgeside_RidgesideVillage/Starbound",
+                                    "RightNeighbor": "Custom_Ridgeside_RidgesideVillage/VillageOffice",
+                                    "UpNeighbor": "Custom_Ridgeside_RidgesideVillage/Pickens",
+                                    "DownNeighbor": "Custom_Ridgeside_RidgesideVillage/Yojeong",
                                     "Text": "{{i18n:RSV.Map.Text.Pikas}}",
                                     "PixelArea": {
                                         "X": 72,
@@ -525,21 +608,15 @@
                                 },
                                 {
                                     "Id": "Starbound",
+                                    "LeftNeighbor": "Custom_Ridgeside_RidgesideVillage/BloomingHillFarmChickenCoop",
+                                    "RightNeighbor": "Custom_Ridgeside_RidgesideVillage/Pikas",
+                                    "UpNeighbor": "Custom_Ridgeside_RidgesideVillage/Heaps",
+                                    "DownNeighbor": "Custom_Ridgeside_RidgesideVillage/Akina",
                                     "Text": "{{i18n:RSV.Map.Text.Starbound}}",
                                     "PixelArea": {
                                         "X": 54,
                                         "Y": 54,
                                         "Width": 17,
-                                        "Height": 14
-                                    },
-                                },
-                                {
-                                    "Id": "BloomingHillFarm",
-                                    "Text": "{{i18n:RSV.Map.Text.BloomingHillFarm}}",
-                                    "PixelArea": {
-                                        "X": 14,
-                                        "Y": 43,
-                                        "Width": 21,
                                         "Height": 14
                                     },
                                 },
@@ -563,6 +640,8 @@
                             "Tooltips": [
                                 {
                                     "Id": "RidgeFalls",
+                                    "RightNeighbor": "Custom_Ridgeside_Ridge/RidgeForest",
+                                    "DownNeighbor": "Custom_Ridgeside_RidgesideVillage/BloomingHillFarm",
                                     "Text": "{{i18n:RSV.Map.Text.RidgeFalls}}",
                                     "PixelArea": {
                                         "X": 14,
@@ -613,6 +692,9 @@
                             "Tooltips": [
                                 {
                                     "Id": "NinjaHouse",
+                                    "LeftNeighbor": "Custom_Ridgeside_Ridge/Ridge",
+                                    "RightNeighbor": "Custom_Ridgeside_RidgesideVillage/OddJobs",
+                                    "DownNeighbor": "Custom_Ridgeside_RidgesideVillage/LogCabinHotel",
                                     "Text": "{{i18n:RSV.Map.Text.NinjaHouse}}",
                                     "PixelArea": {
                                         "X": 89,
@@ -623,6 +705,9 @@
                                 },
                                 {
                                     "Id": "RidgeForest",
+                                    "LeftNeighbor": "Custom_Ridgeside_RidgeFalls/RidgeFalls",
+                                    "RightNeighbor": "Custom_Ridgeside_Ridge/NinjaHouse",
+                                    "DownNeighbor": "Custom_Ridgeside_Ridge/Ridge",
                                     "Text": "{{i18n:RSV.Map.Text.RidgeForest}}",
                                     "PixelArea": {
                                         "X": 74,
@@ -633,6 +718,10 @@
                                 },
                                 {
                                     "Id": "Ridge",
+                                    "LeftNeighbor": "Custom_Ridgeside_RidgesideVillage/Heaps",
+                                    "RightNeighbor": "Custom_Ridgeside_Ridge/NinjaHouse",
+                                    "UpNeighbor": "Custom_Ridgeside_Ridge/RidgeForest",
+                                    "DownNeighbor": "Custom_Ridgeside_RidgesideVillage/Pickens",
                                     "Text": "{{i18n:RSV.Map.Text.Ridge}}"
                                 },
                             ]
@@ -666,6 +755,8 @@
                             "Tooltips": [
                                 {
                                     "Id": "AbandonedHouse",
+                                    "LeftNeighbor": "Custom_Ridgeside_RSVTheHike/Hike",
+                                    "UpNeighbor": "Custom_Ridgeside_RSVCliff/Electrician",
                                     "Text": "{{i18n:RSV.Map.Text.AbandonedHouse}}",
                                     "PixelArea": {
                                         "X": 164,
@@ -676,6 +767,9 @@
                                 },
                                 {
                                     "Id": "Hike",
+                                    "LeftNeighbor": "Custom_Ridgeside_RidgesideVillage/Amethyne",
+                                    "RightNeighbor": "Custom_Ridgeside_RSVTheHike/AbandonedHouse",
+                                    "UpNeighbor": "Custom_Ridgeside_RSVCliff/Electrician",
                                     "Text": "{{i18n:RSV.Map.Text.Hike}}"
                                 },
                             ]
